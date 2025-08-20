@@ -1,5 +1,5 @@
 <p align="center">
-  <strong style="font-size:24px;">🎓 My Certifications</strong>
+  <strong style="font-size:40px;">🎓 My Certifications</strong>
 </p>
 
 <p align="center">
